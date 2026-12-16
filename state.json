@@ -1,5 +1,8 @@
 {
-  "pending": null,
+  "pending": {
+    "signal": "SELL",
+    "target_time": "2026-12-16T03:10:00+00:00"
+  },
   "history": [],
-  "last_signal_candle": null
+  "last_signal_candle": "2026-12-16T03:10:00+00:00"
 }
