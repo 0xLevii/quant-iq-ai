@@ -9,7 +9,9 @@ export default {
 
     if (url.pathname === "/telegram" && request.method === "POST") {
       const secret = request.headers.get("X-Telegram-Bot-Api-Secret-Token");
-
+console.log("WEBHOOK_SECRET configured:", Boolean(env.WEBHOOK_SECRET));
+console.log("Telegram header received:", Boolean(secret));
+console.log("Secret matches:", secret === env.WEBHOOK_SECRET);
       if (!secret || secret !== env.WEBHOOK_SECRET) {
         return new Response("Unauthorized", { status: 401 });
       }
