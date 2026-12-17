@@ -2,3 +2,10 @@
 name = "quant-iq-ai"
 main = "worker.js"
 compatibility_date = "2026-12-16"
+
+[triggers]
+crons = ["* * * * *"]
+
+[[kv_namespaces]]
+binding = "SIGNALS_KV"
+id = "d7b5cdb998854406b5a0959b35cfb7b8"
